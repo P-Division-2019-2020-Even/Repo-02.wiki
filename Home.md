@@ -84,6 +84,5 @@ Design a light weight musical bot that will play a wooden flute.The flute will b
 |6.|Bot should work continuously for 2 hours|
 
 
-
-
+## 2.2 Function tree
 
