@@ -8,11 +8,11 @@ For a upcoming event in KLETECH, there is a need for robot which can play flute 
 |2.|How many tunes do you want the bot to play?|4|Constraint|
 |3.|What should be the duration of each song?|1 min-1 min 15 secs|Constraint|
 |4.|What should be the mode of selecting songs?|Manual|Function|
-|5.|What should be the length of the flute?|30-40 cms|Constraints|
+|5.|What should be the length of the flute?|30-40 cms|Constraint|
 |6.|What should be the dimension of the bot?|50x20x20 cms|Constraint|
 |7.|Flute should be made out of which material?|Wood|Objective|
 |8.|For how many hours should the bot work continuously?|2 hours|Function|
-|9.|What should be the maximum cost of the bot?|Rs.4000|Constraints|
+|9.|What should be the maximum cost of the bot?|Rs.4000|Constraint|
 
 ## 1.2 Basic Survey and Requirements
 
