@@ -24,7 +24,7 @@ For a upcoming event in KLETECH, there is a need for robot which can play flute 
 |4.|Materials to be used|Material of the flute should be light weight wood|
 |5.|No. of tunes to  play|Bot should at least play 4 tunes at one stretch|
 
-##1.3 Identifying Clients's Objectives
+## 1.3 Identifying Clients's Objectives
 
 |  |      objectives    |
 |--|--|
@@ -33,7 +33,11 @@ For a upcoming event in KLETECH, there is a need for robot which can play flute 
 |3.|Selection of the song should be manual|
 |4.|Material of the flute should be wood|
 
-1.4 Identify Constraints
+### Problem definition version 1.1:- 
+Design a light weight musical bot playing a wooden flute, blown by an automatic air 
+blower.Selection of the tune should be manual.
+
+## 1.4 Identify Constraints
 
 |  |      Constraints   |
 |--|--|
@@ -44,9 +48,42 @@ For a upcoming event in KLETECH, there is a need for robot which can play flute 
 |5.|Each tune should be of duration 1min-1.15min|
 |6.|Bot should continuously work for atleast 2hrs|
 |7.|Cost of the BOT should be within Rs.4000|
+
+### Problem definition version 1.2:- 
+Design a light weight musical bot playing a wooden flute, blown by an automatic air 
+blower.Selection of the tune should be manual.The flute will be of the length 30-40 centimeters.The entire bot will be of the length 40-50 centimeters.The breadth of the bot will be 20 centimeters.The height of the bot will be 15-20 centimeters.The total cost of the bot will not exceed Rs.4000 .
+
+
+## 1.5 Establish Functions
+
+|  |      Functions     |
+|--|--|
+|1.|Bot should work continuously for 2 hours|
+|2.|Holes of the flute will be closed and opened automatically according to the tune|
+|3.|Selection of the tune will be manual|
+|4.|Air flow inside the flute will be controlled|
+|5.|Shuffling of the tunes will be automatic|
   
 
+### Problem definition version 1.3 
+Design a light weight musical bot that will play a wooden flute.The flute will be of the length 30-40 centimeters.The entire bot will be of the length 40-50 centimeters.The breadth of the bot will be 20 centimeters.The height of the bot will be 15-20 centimeters.The bot will play 4 tunes each of duration 1 minute to 1 minute 15 seconds.The air flow inside the flute will be controlled.The selection of the tune will be manual.The total cost of the bot will not exceed Rs.4000 .
 
 
-### Problem definition : 
-Design a light weight musical bot that will play a wooden flute.The flute will be of the length 30-40 centimeters.The entire bot will be of the length 40-50 centimeters.The breadth of the bot will be 20 centimeters.The height of the bot will be 15-20 centimeters.The bot will play 4 tunes each of duration 1 minute to 1 minute 15 seconds.The selection of the tune will be manual.The total cost of the bot will not exceed Rs.4000 .
+
+# 2.Conceptual Design and Product Architecture
+
+## 2.1 Establishing Functions
+
+| Sl.NO. |       Functions    |
+|--|--|
+|1.|Controlling the air flow|
+|2.|Selection of song|
+|3.|Closing and opening of flute holes according to the tune|
+|4.|Holes will be closed and opened with the help of rubber caps|
+|5.|Automatic shuffling of tunes|
+|6.|Bot should work continuously for 2 hours|
+
+
+
+
+
