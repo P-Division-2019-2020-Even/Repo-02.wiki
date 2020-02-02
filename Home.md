@@ -88,5 +88,3 @@ Design a light weight musical bot that will play a wooden flute.The flute will b
 
 
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/expo.pdf)
-
