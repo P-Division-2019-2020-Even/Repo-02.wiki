@@ -91,3 +91,15 @@ Design a light weight musical bot that will play a wooden flute.The flute will b
 2.3 Function Clustering
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/capture2.PNG)
+
+2.3.1 Sub System Identified
+
+1. Flute handling unit.
+2. Air blowing unit.
+3. User interaction unit.
+4. Tune playing unit.
+5. Casing.
+
+2.4 Establishing Means - Morphological Chart
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/Capture3.PNG)
