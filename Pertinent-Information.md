@@ -1,0 +1,25 @@
+# 02.Pertinent Information
+
+## Need statement
+For an upcoming event in KLETECH, there is a need for robot which can play musical instruments  to entertain the audience. 
+
+## Introduction
+
+### What is a musical bot?
+A musical bot is a robot that plays a musical instrument without any human interruption, but with prior human instructions(i.e accepts user inputs).
+
+### Why there is a need for musical bot?
+* Undeterred by reactions of audience.
+* No human errors involved provided the instructions are accurately fed.
+* Continuous performance for the predetermined period of working without any rest in between.
+
+what kind of information sources are to be searched?
+
+1. https://youtu.be/J8-qwAzsvn4
+  This is a arduino based flute playing musical bot that runs on 6 servo motors.
+
+2. https://youtu.be/Qd2VciOgcfw
+  This is a wooden end-blown flute playing musical bot driven by  pneumatics and an Arduino microprocessor. Music is programmed in Arduino and an infrared proximity sensor is used to trigger the tunes during interaction. 
+
+3.https://hackaday.com/2017/01/01/mechano-robotic-flute-made-from-an-old-shotgun/
+  It is a mechano-robotic flute built from recovered industrial parts, played using compressed air, and controlled by an Arduino.
