@@ -29,3 +29,6 @@ what kind of information sources are to be searched?
 
 ## Some existing solutions:
 
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/fl2.jpg)
+
+This is a arduino based flute playing musical bot that runs on 8 servo motors each of 5V. It accepts the instructions from the pre-return code
