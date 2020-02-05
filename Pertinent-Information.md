@@ -24,4 +24,8 @@ what kind of information sources are to be searched?
 3. https://hackaday.com/2017/01/01/mechano-robotic-flute-made-from-an-old-shotgun/
   It is a mechano-robotic flute built from recovered industrial parts, played using compressed air, and controlled by an Arduino.
 
-4. 
+4. http://martinriches.de/fpmcmore.html
+  It is a flute playing musical bot fitted with 12 electro-magnetic keys corresponding to the fingers of a human player.
+
+## Some existing solutions:
+
