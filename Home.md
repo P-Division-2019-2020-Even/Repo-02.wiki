@@ -103,3 +103,4 @@ Design a light weight musical bot that will play a wooden flute.The flute will b
 2.4 Establishing Means - Morphological Chart
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/Capture3.PNG)
+
