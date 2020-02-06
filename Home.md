@@ -28,10 +28,10 @@ For a upcoming event in KLETECH, there is a need for robot which can play flute 
 
 |  |      objectives    |
 |--|--|
-|1.|Flute should be fixed on a stand|
-|2.|Air blower should be automatic|
-|3.|Selection of the song should be manual|
-|4.|Material of the flute should be wood|
+|1.|It should be easy to use.|
+|2.|It should be portable|
+|3.|It should involve more of standard parts|
+
 
 ### Problem definition version 1.1:- 
 Design a light weight musical bot playing a wooden flute, blown by an automatic air 
@@ -41,13 +41,15 @@ blower.Selection of the tune should be manual.
 
 |  |      Constraints   |
 |--|--|
-|1.|Bot should be of less weight|
+|1.|Flute should be of weight 60-70  gms |
 |2.|Length of the flute should be 30-40cms|
-|3.|Dimension of the entire BOT should be 50X20X20|
+|3.|Dimension of the entire BOT should be 50X20X20 cms|
 |4.|Bot should play four tunes|
 |5.|Each tune should be of duration 1min-1.15min|
 |6.|Bot should continuously work for atleast 2hrs|
 |7.|Cost of the BOT should be within Rs.4000|
+|6.|Material of the flute should be wood.|
+  
 
 ### Problem definition version 1.2:- 
 Design a light weight musical bot playing a wooden flute, blown by an automatic air 
@@ -63,7 +65,7 @@ blower.Selection of the tune should be manual.The flute will be of the length 30
 |3.|Selection of the tune will be manual|
 |4.|Air flow inside the flute will be controlled|
 |5.|Shuffling of the tunes will be automatic|
-  
+|
 
 ### Problem definition version 1.3 
 Design a light weight musical bot that will play a wooden flute.The flute will be of the length 30-40 centimeters.The entire bot will be of the length 40-50 centimeters.The breadth of the bot will be 20 centimeters.The height of the bot will be 15-20 centimeters.The bot will play 4 tunes each of duration 1 minute to 1 minute 15 seconds.The air flow inside the flute will be controlled.The selection of the tune will be manual.The total cost of the bot will not exceed Rs.4000 .
@@ -82,6 +84,7 @@ Design a light weight musical bot that will play a wooden flute.The flute will b
 |4.|Holes will be closed and opened with the help of rubber caps|
 |5.|Automatic shuffling of tunes|
 |6.|Bot should work continuously for 2 hours|
+|7.|Flute should be fixed|
 
 
 ## 2.2 Function tree
