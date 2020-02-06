@@ -24,19 +24,19 @@ Justification
 
 |Design Idea No.|objective|Score given|Justification|
 |---|---|---|---|
-|1|Ease of use| | |
-| |Portability| | |
-| |Use of standard Parts| | |
-| |Cost| | |
+|1|Ease of use|++ | |
+| |Portability|- | The structure is very huge as it requires separate structure to place photo cells|
+| |Use of standard Parts| +|No custom made parts involved. |
+| |Cost|- |It uses 12 electromagnets,15 photo cells and a soundproof black box which makes it more expensive. |
 |2|Ease of use| | |
 | |Portability| | |
 | |Use of standard Parts| | |
 | |Cost| | |
-|3|Ease of use| | |
-| |Portability| | |
-| |Use of standard Parts| | |
-| |Cost| | |
-|4|Ease of use| | |
-| |Portability| | |
-| |Use of standard Parts| | |
-| |Cost| | |
+|3|Ease of use|+ | |
+| |Portability| +| |
+| |Use of standard Parts| +| |
+| |Cost|0 | |
+|4|Ease of use|- | |
+| |Portability| -| |
+| |Use of standard Parts|- | |
+| |Cost| -| |
