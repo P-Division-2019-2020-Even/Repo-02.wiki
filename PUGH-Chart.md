@@ -24,19 +24,19 @@ Justification
 
 |Design Idea No.|objective|Score given|Justification|
 |---|---|---|---|
-|1|Ease of use|++ | |
+|1|Ease of use|++| No complicated user interaction involved.|
 | |Portability|- | The structure is very huge as it requires separate structure to place photo cells|
-| |Use of standard Parts| +|No custom made parts involved. |
+| |Use of standard Parts| +|No custom made parts involved|
 | |Cost|- |It uses 12 electromagnets,15 photo cells and a soundproof black box which makes it more expensive. |
 |2|Ease of use| | |
 | |Portability| | |
 | |Use of standard Parts| | |
 | |Cost| | |
-|3|Ease of use|+ | |
-| |Portability| +| |
-| |Use of standard Parts| +| |
+|3|Ease of use|+| Involves less efforts for usage|
+| |Portability|+|All components are Smaller in sizes |
+| |Use of standard Parts| +|All parts are readily available. |
 | |Cost|0 | |
-|4|Ease of use|- | |
-| |Portability| -| |
-| |Use of standard Parts|- | |
-| |Cost| -| |
+|4|Ease of use|- | Works on the principle of hydraulics and pneumatics.|
+| |Portability| -| The bot is non movable.|
+| |Use of standard Parts|- | Hydraulic structures are customized.|
+| |Cost|-| Expensive parts are used|
