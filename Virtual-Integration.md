@@ -24,4 +24,4 @@
 
 ## Circuit for user interaction: 
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit3.jpeg)
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit.jpeg)
