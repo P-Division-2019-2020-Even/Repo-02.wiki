@@ -55,6 +55,21 @@
 |Material interaction|Controlled air flow|-|
 |Data interaction|  -  |  -  |
 |Spatial interaction|Blower|  -  |
+
+
+|  Flute   |   Blowing unit   |  Tune playing unit and casing  |
+|--|--|--|
+|Material interaction|-|-|
+|Data interaction|-|-|
+|Spacial interaction|Flute head|Copper strings with rubber caps|
+
+
+|   Tune playing unit and casing   |   Flute   |   Blowing unit   |
+|--|--|--|
+|Material interaction|-|-|
+|Data interaction|-|Code of the tune|
+|Spacial interaction|copper strings with rubber caps|-|
+
  
                
 	
