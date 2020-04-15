@@ -29,3 +29,7 @@
 # Bill of materials
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/BOM.png)
+
+# Battery and Motor sizing
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/Battery%20sizing.png)
