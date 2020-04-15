@@ -1,17 +1,27 @@
 # 3D modeling of different subsystems : 
 
-Subsystem 1: 
+## Subsystem 1: 
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/flutestand.PNG)
 
-Subsystem 2:
+## Subsystem 2:
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/playingunit.PNG)
 
-Subsystem 3:
+## Subsystem 3:
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/airblower.PNG)
 
 # 3D Model Assembly
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/assembly!.PNG)
+
+# Circuit Diagram : 
+
+Circuit for tune playing unit: 
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit2.jpeg)
+
+Circuit for user interaction: 
+
+
