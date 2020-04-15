@@ -26,6 +26,10 @@
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit.jpeg)
 
+# Flowchart
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/flowchart.PNG)
+
 # Bill of materials
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/BOM.png)
