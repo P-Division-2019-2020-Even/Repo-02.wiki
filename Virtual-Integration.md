@@ -18,10 +18,10 @@
 
 # Circuit Diagram : 
 
-Circuit for tune playing unit: 
+## Circuit for tune playing unit: 
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit2.jpeg)
 
-Circuit for user interaction: 
+## Circuit for user interaction: 
 
-
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit3.jpeg)
