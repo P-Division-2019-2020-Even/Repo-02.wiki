@@ -34,6 +34,10 @@
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/BOM.png)
 
+# Battery and Motor Sizing
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/Motor%20Battery%20Sizing.png)
+
 # Functions and Specifications
 
 |  FUNCTIONS  |    SPECIFICATIONS   |
