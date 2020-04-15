@@ -48,6 +48,13 @@
 |Blowing of air blower|Air blower blows continuously for 2hrs having 12V supplY|
 
 
+# Interface performance specifications
+
+| Blowing unit  |    Flute     |   Tune playing unit and casing    |
+|--|--|--|
+|Material interaction|Controlled air flow|-|
+|Data interaction|  -  |  -  |
+|Spatial interaction|Blower|  -  |
  
                
 	
