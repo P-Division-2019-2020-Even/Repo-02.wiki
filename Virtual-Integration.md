@@ -71,6 +71,4 @@
 |Spacial interaction|copper strings with rubber caps|-|
 
  
-               
-	
 
