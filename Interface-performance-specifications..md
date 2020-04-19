@@ -18,6 +18,6 @@
 |--|--|--|
 |Material interaction|-|-|
 |Data interaction|-|-|
-|Spatial interaction|copper strings with rubber caps cover the holes of the flute|-|
+|Spatial interaction|copper strings with rubber caps cover the holes of the flute|copper string with the air barrier is attached to the blower|
 
 
