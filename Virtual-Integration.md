@@ -18,9 +18,12 @@
 
 # Circuit Diagram : 
 
-## Circuit for tune playing unit: 
+## Circuit for tune playing unit without PCA9685 servo driver: 
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/circuit2.jpeg)
+
+## Circuit for tune playing unit with PCA9685 servo driver: 
+
 
 ## Circuit for user interaction: 
 
@@ -28,7 +31,7 @@
 
 # Flowchart
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/flowchart.PNG)
+
 
 # Bill of materials
 
