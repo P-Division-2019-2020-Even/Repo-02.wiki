@@ -49,7 +49,31 @@
 |9|RUBBER BANDS|-|-|6|-|
 |10|AIR BLOWER|-|52mmX52mmX50mm|1|-|
   
+
 # Battery and Motor Sizing
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/Motor%20Battery%20Sizing.png)
+## BATTERY SIZING
+
+|VOLTAGE|
+|--|
+|Voltage drawn by each SERVO MOTOR = 5V|
+|Total no. of SERVO MOTORS used = 7|
+
+|CURRENT|
+|--|
+|Current drawn by each SERVO MOTOR = 250mA|
+|Total no. of SERVO MOTORS used = 7|
+|Power consumption = 0.250*5  =1.25 Watt| 
+|Therefore, Total Power consumption = 1.25*7 =  8.75 Watt|
+
+## MOTOR SIZING 
+| |
+|--|
+|Mass of Rubber cap = 0.016 kg cm|
+|Length of MOTOR SHAFT with wire = 11cm|
+|Factor of safety = 1.5|
+|TORQUE = 0.016*11 = 0.176 kg cm|
+|Therefore, Final Torque = 0.176*1.5 = 0.264 kg cm|
+ 
+
 
