@@ -74,6 +74,8 @@
 |Factor of safety = 1.5|
 |TORQUE = 0.016*11 = 0.176 kg cm|
 |Therefore, Final Torque = 0.176*1.5 = 0.264 kg cm|
+The torque of SG-90 servo motor is 1.8 kg cm.
+Hence SG-90 servo motors is acceptable.
  
 
 
