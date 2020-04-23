@@ -36,8 +36,12 @@
 
 # Bill of materials
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/BOM.png)
-
+| Sl.no |  PART NAME  |  MATERIAL |  SPECIFICATION  | QUANTITY | FABRICATION |
+|--|--|--|--|--|--|
+|1|FLUTE|BAMBOO|L = 440mm ; D = 1.7mm|1|-|
+|2|CASING OF SERVO MOTOR|FOAM SHEET|L = 270mm ; B = 180mm ; H = 70mm|1|CUTTING AND BINDING|
+|3|CLAMPS TO FIX SERVO MOTOR|-|WIDTH = 25mm ; HEIGHT = 14mm|6|BINDING| 
+  
 # Battery and Motor Sizing
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-02/blob/master/Motor%20Battery%20Sizing.png)
