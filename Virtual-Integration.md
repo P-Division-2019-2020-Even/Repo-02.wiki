@@ -69,7 +69,7 @@
 ## MOTOR SIZING 
 | |
 |--|
-|Mass of Rubber cap = 0.016 kg cm|
+|Mass of Rubber cap = 0.016 kg|
 |Length of MOTOR SHAFT with wire = 11cm|
 |Factor of safety = 1.5|
 |TORQUE = 0.016*11 = 0.176 kg cm|
