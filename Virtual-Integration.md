@@ -63,6 +63,7 @@
 |--|
 |Current drawn by each SERVO MOTOR = 250mA|
 |Total no. of SERVO MOTORS used = 7|
+|Total current drawn =1750mA|
 |Power consumption = 0.250*5  =1.25 Watt| 
 |Therefore, Total Power consumption = 1.25*7 =  8.75 Watt|
 
